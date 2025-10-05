@@ -1,3 +1,5 @@
+# Técnica two pointer para arrays iniciando na primeira posição e na última posição
+
 array = [2, 7, 11, 15]
 array.sort()
 
