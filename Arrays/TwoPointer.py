@@ -19,4 +19,4 @@ for i in range(len(array)):
         left += 1
     elif soma == target:
         print([nums[left][0], nums[right][0]])
-    
+# Utilizamos a função enumerate que cria uma tupla com a posição e valor de cada elemento do array
